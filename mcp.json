@@ -1,0 +1,10 @@
+{
+    "mcpServers": {
+      "civil-ai": {
+        "command": "C:\\Project-AI\\CivilAIAssistant\\venv\\Scripts\\python.exe",
+        "args": [
+          "C:\\Project-AI\\CivilAIAssistant\\server.py"
+        ]
+      }
+    }
+  }

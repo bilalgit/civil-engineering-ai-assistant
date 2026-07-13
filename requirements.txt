@@ -1,0 +1,3 @@
+mcp
+reportlab
+openpyxl
